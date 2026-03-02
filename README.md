@@ -65,7 +65,7 @@ cd Collab_repo
 ## 📊 Статистика репозитория
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ВАШ_НИК&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=arty12124&show_icons=true&theme=tokyonight" />
 </p>
 
 ---
