@@ -54,7 +54,7 @@ Collab_repo/
 
 ```bash
 # Клонировать репозиторий
-git clone https://github.com/ВАШ_НИК/Collab_repo.git
+git clone https://github.com/arty12214/Collab_repo.git
 
 # Перейти в папку проекта
 cd Collab_repo
