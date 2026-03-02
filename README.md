@@ -58,7 +58,7 @@
     <img src="https://sun9-76.userapi.com/s/v1/ig2/Tmk4evW92TeEAtVgVkrkD8O3qvoWLNvil0NYeSR_9W-C1qUxEtDNek4BGiA2Wab4CytW51qrrNH_Vhj13K-Lshbd.jpg?quality=95&from=bu&cs=240x0" width="90" style="border-radius:50%"/><br/>
     <b>Arty12124</b><br/>
     <sub>Бучинский Артур</sub><br/>
-    <a href="https://github.com/arty12124"><img src="https://sun9-76.userapi.com/s/v1/ig2/Tmk4evW92TeEAtVgVkrkD8O3qvoWLNvil0NYeSR_9W-C1qUxEtDNek4BGiA2Wab4CytW51qrrNH_Vhj13K-Lshbd.jpg?quality=95&as=32x28,48x42,72x63,108x95,160x141,240x211,360x317,480x423,540x475,640x563,720x634,1080x951,1280x1127,1440x1268,2441x2149&from=bu&cs=2441x0"/></a>
+    <a href="https://github.com/arty12124"><img src="https://sun9-76.userapi.com/s/v1/ig2/Tmk4evW92TeEAtVgVkrkD8O3qvoWLNvil0NYeSR_9W-C1qUxEtDNek4BGiA2Wab4CytW51qrrNH_Vhj13K-Lshbd.jpg?quality=95&as=32x28,48x42,72x63,108x95,160x141,240x211,360x317,480x423,540x475,640x563,720x634,1080x951,1280x1127,1440x1268,2441x2149&from=bu&cs=2441x0" width="90" /></a>
   </td>
   <td align="center">
     <img src="https://github.com/identicons/Aleksandr-Sergeevich07.png" width="90" style="border-radius:50%"/><br/>
