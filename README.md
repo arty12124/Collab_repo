@@ -1,81 +1,167 @@
-<!-- Баннер -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Collab_repo&fontSize=40&fontColor=ffffff&animation=fadeIn" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-In%20Progress-brightgreen?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python" />
-  <img src="https://img.shields.io/badge/GitHub-Collaboration-black?style=for-the-badge&logo=github" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Collab_repo&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Лабораторные%20работы%20по%20курсу&descAlignY=58&descSize=18&descColor=a78bfa" />
 
----
+<br/>
 
-## 👥 Авторы проекта
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Python+%7C+C%2B%2B+%7C+Алгоритмы+%7C+Структуры+данных;Совместная+разработка+🤝;Учимся%2C+кодим%2C+растём+🚀)](https://git.io/typing-svg)
 
-<p align="center">
-  <img src="https://sun9-76.userapi.com/s/v1/ig2/Tmk4evW92TeEAtVgVkrkD8O3qvoWLNvil0NYeSR_9W-C1qUxEtDNek4BGiA2Wab4CytW51qrrNH_Vhj13K-Lshbd.jpg?quality=95&as=32x28,48x42,72x63,108x95,160x141,240x211,360x317,480x423,540x475,640x563,720x634,1080x951,1280x1127,1440x1268,2441x2149&from=bu&cs=2441x0" width="80" />
-</p>
+<br/>
 
-- **Arty12124** (Бучинский Артур)  
-- **Aleksandr-Sergeevich07** (Александр Шутов)
+<img src="https://img.shields.io/badge/🔥 Status-In Progress-brightgreen?style=for-the-badge&labelColor=1a1a2e" />
+&nbsp;
+<img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=1a1a2e" />
+&nbsp;
+<img src="https://img.shields.io/badge/C++-17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=1a1a2e" />
+&nbsp;
+<img src="https://img.shields.io/badge/GitHub-Collab-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e" />
+
+</div>
 
 ---
 
-## 📌 О проекте
+## 👾 О проекте
 
-> 📚 Репозиторий создан для хранения лабораторных работ.  
-> Здесь будут размещаться все выполненные задания по курсу.
-
----
-
-## 📂 Структура проекта
-
+<table>
+<tr>
+<td>
 ```
-Collab_repo/
+📦 Collab_repo — совместный учебный репозиторий
+───────────────────────────────────────────────
+📚 Цель     : хранение лабораторных работ
+💻 Языки    : Python 3.x, C++17
+🤝 Команда  : 2 разработчика
+🔄 Статус   : активная разработка
+```
+
+</td>
+<td>
+
+Здесь хранятся все выполненные лабораторные работы по курсу.  
+Каждая работа — отдельная папка с исходниками и описанием.  
+Проект объединяет **Python** и **C++**, охватывая широкий спектр задач:  
+алгоритмы, структуры данных, ООП и многое другое.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 👥 Команда
+
+<div align="center">
+
+<table>
+<tr>
+  <td align="center">
+    <img src="https://sun9-76.userapi.com/s/v1/ig2/Tmk4evW92TeEAtVgVkrkD8O3qvoWLNvil0NYeSR_9W-C1qUxEtDNek4BGiA2Wab4CytW51qrrNH_Vhj13K-Lshbd.jpg?quality=95&from=bu&cs=240x0" width="90" style="border-radius:50%"/><br/>
+    <b>Arty12124</b><br/>
+    <sub>Бучинский Артур</sub><br/>
+    <a href="https://github.com/arty12124"><img src="https://img.shields.io/badge/-@arty12124-181717?style=flat-square&logo=github"/></a>
+  </td>
+  <td align="center">
+    <img src="https://github.com/identicons/Aleksandr-Sergeevich07.png" width="90" style="border-radius:50%"/><br/>
+    <b>Aleksandr-Sergeevich07</b><br/>
+    <sub>Александр Шутов</sub><br/>
+    <a href="https://github.com/Aleksandr-Sergeevich07"><img src="https://img.shields.io/badge/-@Aleksandr--Sergeevich07-181717?style=flat-square&logo=github"/></a>
+  </td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## 📂 Структура репозитория
+```
+📁 Collab_repo/
 │
-├── lab1/
-├── lab2/
-├── lab3/
-└── README.md
+├── 🐍 lab1/          # Лабораторная работа 1
+│   ├── solution.py
+│   └── README.md
+│
+├── 🐍 lab2/          # Лабораторная работа 2
+│   ├── solution.py
+│   └── README.md
+│
+├── ⚙️  lab3/          # Лабораторная работа 3
+│   ├── solution.cpp
+│   └── README.md
+│
+└── 📄 README.md
 ```
 
----
-
-## 🛠 Используемые технологии
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
-</p>
+> 🐍 — Python-решения &nbsp;|&nbsp; ⚙️ — C++ решения
 
 ---
 
-## 📖 Как пользоваться
+## 🛠️ Технологии
 
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,cpp,git,github,vscode,linux&theme=dark" />
+
+<br/><br/>
+
+| Технология | Применение |
+|:---:|:---|
+| ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | Алгоритмы, скрипты, работа с данными |
+| ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) | Низкоуровневые структуры, ООП, производительность |
+| ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) | Контроль версий и совместная разработка |
+| ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) | Основная среда разработки |
+
+</div>
+
+---
+
+## ⚡ Быстрый старт
 ```bash
-# Клонировать репозиторий
+# 📥 Клонировать репозиторий
 git clone https://github.com/arty12124/Collab_repo.git
 
-# Перейти в папку проекта
+# 📁 Перейти в папку
 cd Collab_repo
+
+# 🐍 Запустить Python-решение
+python lab1/solution.py
+
+# ⚙️ Скомпилировать и запустить C++
+g++ -std=c++17 lab3/solution.cpp -o lab3/solution
+./lab3/solution
 ```
 
 ---
 
-## 📊 Статистика репозитория
+## 📊 Статистика
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=arty12124&show_icons=true&theme=tokyonight" />
-</p>
+<div align="center">
 
----
+<img src="https://github-readme-stats.vercel.app/api?username=arty12124&show_icons=true&theme=midnight-purple&border_radius=12&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=cdd6f4" />
 
-## ⭐ Статус проекта
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arty12124&layout=compact&theme=midnight-purple&border_radius=12&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=cdd6f4" />
 
-🟢 В активной разработке  
+</div>
 
 ---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer"/>
-</p>
+## 🗺️ Дорожная карта
+
+- [x] 🏗️ Создание репозитория и структуры
+- [x] 🐍 Первые лабораторные на Python
+- [ ] ⚙️ Лабораторные на C++
+- [ ] 📝 Документация к каждой работе
+- [ ] 🔄 CI/CD для автоматической проверки
+- [ ] 🏆 Финальный проект на двух языках
+
+---
+
+<div align="center">
+
+### ⭐ Если репозиторий был полезен — поставь звезду!
+
+*Сделано с ❤️ и большим количеством кофе ☕*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=130&section=footer"/>
+
+</div>
