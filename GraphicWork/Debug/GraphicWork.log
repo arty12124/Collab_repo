@@ -1,0 +1,3 @@
+﻿  Program.cpp
+C:\Works\C++\GraphicWork\Program.cpp(4,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+  GraphicWork.vcxproj -> C:\Works\C++\GraphicWork\Debug\GraphicWork.exe
