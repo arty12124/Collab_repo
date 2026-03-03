@@ -68,17 +68,38 @@
 <table>
 <tr>
   <td align="center">
-    <img src="https://sun9-76.userapi.com/s/v1/ig2/Tmk4evW92TeEAtVgVkrkD8O3qvoWLNvil0NYeSR_9W-C1qUxEtDNek4BGiA2Wab4CytW51qrrNH_Vhj13K-Lshbd.jpg?quality=95&as=32x28,48x42,72x63,108x95,160x141,240x211,360x317,480x423,540x475,640x563,720x634,1080x951,1280x1127,1440x1268,2441x2149&from=bu&cs=2441x0" width="90" style="border-radius:50%"/><br/>
+    <img src="https://avatars.githubusercontent.com/u/195477026?v=4" width="90" style="border-radius:50%"/><br/>
     <b>Arty12124</b><br/>
     <sub>Бучинский Артур</sub><br/>
     <a href="https://github.com/arty12124"><img src="https://img.shields.io/badge/-@arty12124-181717?style=flat-square&logo=github"/></a>
   </td>
+
+
+  
   <td align="center">
-    <img src="https://github.com/identicons/Aleksandr-Sergeevich07.png" width="90" style="border-radius:50%"/><br/>
+    <img src="https://avatars.githubusercontent.com/u/265022255?v=4" width="90" style="border-radius:50%"/><br/>
     <b>Aleksandr-Sergeevich07</b><br/>
     <sub>Александр Шутов</sub><br/>
     <a href="https://github.com/Aleksandr-Sergeevich07"><img src="https://img.shields.io/badge/-@Aleksandr--Sergeevich07-181717?style=flat-square&logo=github"/></a>
   </td>
+
+
+
+   <td align="center">
+    <img src="https://avatars.githubusercontent.com/u/141409503?v=4" width="90" style="border-radius:50%"/><br/>
+    <b>L1agushka</b><br/>
+    <sub>Старовойтов Алексей</sub><br/>
+    <a href="https://github.com/L1agushka"><img src="https://img.shields.io/badge/-@L1agushka-181717?style=flat-square&logo=github"/></a>
+  </td>
+
+
+  <td align="center">
+    <img src="https://avatars.githubusercontent.com/u/184373384?v=4" width="90" style="border-radius:50%"/><br/>
+    <b>FazbearYT</b><br/>
+    <sub>Комаров Илья</sub><br/>
+    <a href="https://github.com/FazbearYT"><img src="https://img.shields.io/badge/-@FazbearYT-181717?style=flat-square&logo=github"/></a>
+  </td>
+  
 </tr>
 </table>
 
